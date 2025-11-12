@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Records Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Records Management System</h1>
+        
+        <form id="studentForm">
+            <input type="hidden" id="editMode" value="">
+            <label>
+                Full Name
+                <input type="text" id="fullName" required>
+            </label>
+            <label>
+                Student ID
+                <input type="text" id="studentId" required>
+            </label>
+            <label>
+                Course
+                <input type="text" id="course" required>
+            </label>
+            <label>
+                Year Level
+                <input type="number" id="yearLevel" min="1" max="6" required>
+            </label>
+            <label>
+                Email Address
+                <input type="email" id="email" required>
+            </label>
+            <button type="submit" id="submitBtn">Add Student</button>
+        </form>
+
+        <div class="search-sort">
+            <input type="text" id="searchBar" placeholder="Search by ID, Course, or Year Level">
+            <button id="sortById">Sort by ID</button>
+            <button id="sortByName">Sort by Name</button>
+        </div>
+
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>Full Name</th>
+                    <th>Student ID</th>
+                    <th>Course</th>
+                    <th>Year Level</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Records will be injected here -->
+            </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
